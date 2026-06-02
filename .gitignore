@@ -1,0 +1,9 @@
+data/
+models/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.out
+kaggle_download.err
